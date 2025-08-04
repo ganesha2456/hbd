@@ -1,0 +1,32 @@
+{
+  "greeting": "Hi",
+  "name": "RIDDHI👋",
+ 
+  "greetingText": "I’m so lucky to meet you in these years of my life🤗",
+  "wishText": "May your beautiful face stay the same, with flowers in your hair, year after year.May you give time to people(IDK)😏.",
+  "imagePath": "img/lydia2.png",
+  "text1": "Today is your birthday!!! :D",
+  "textInChatBox": "I very very very sincerely wish you a happy birthday!!! Lots and lots of happiness...",
+  "sendButtonLabel": "Send",
+  "text2": "I want to give you Winter Internship Offer🎅",
+  "text3": "I seriously thought about it for a short time😆",
+  "text4": "I realized that I want to do something",
+  "text4Adjective": "special",
+  "text5Entry": "Because,",
+  "text5Content": "you are very special🐧",
+  "smiley": ":)",
+  "bigTextPart1": "So",
+  "bigTextPart2": "",
+  "wishHeading": "Happy Birthday!🎂🥳",
+  "outroText": "I hope you like this little surprise!",
+  "replayText": "If you like it,Just Reply Me🤞 Or...",
+  "outroSmiley": ":)",
+   "music": "./music/bgMusic.mp3",
+  "fonts": [
+    {
+      "name": "Sour Gummy",
+      "path": "https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap"
+    }
+  ]
+}
+
